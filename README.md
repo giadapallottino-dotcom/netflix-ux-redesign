@@ -21,8 +21,8 @@ My specific interventions included:
 4. **Visual Hierarchy:** Restyled primary and secondary call-to-action buttons to guide the user naturally towards their goal without dark patterns.
 
 ## Repository Structure
-- **`/Research_and_Analysis`**: Contains the collective team research, Task Analysis, and general UX auditing (PDF formats).
-- **`/My_UI_Contributions`**: Contains the high-fidelity mockups, wireframes, and UI components I personally designed for the Subscription Modification flow.
+- **Netflix-redesign**: Contains the collective team research, Task Analysis, and general UX auditing (PDF formats).
+- **Modifica-abbonamento**: Contains the high-fidelity mockups, wireframes, and UI components I personally designed for the Subscription Modification flow.
 
 ## Tools Used
 - **Figma and Power Point** (Wireframing, Prototyping, High-Fidelity UI)
